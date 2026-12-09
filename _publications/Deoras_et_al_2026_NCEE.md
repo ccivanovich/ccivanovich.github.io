@@ -6,7 +6,7 @@ permalink: /publication/greenhouse-gases-aerosols-moist-heat-India
 excerpt: ''
 date: 2026-12-08
 venue: 'Nature Communications Earth & Environment'
-paperurl: '../../files/Deoras et al. 2026_Nature Communications Earth and Environment.pdf'
+paperurl: '../../files/Deoras et al. 2026_Nature Communictions Earth and Environment.pdf'
 citation: 'Deoras, A., Wilcox, L.J., Samset, B.H. et al. (2026). Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon. Nature Communications Earth & Environment, 7, 992. https://doi.org/10.1038/s43247-026-04182-8'
 ---
 
