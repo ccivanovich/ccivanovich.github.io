@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-## UK Research Visits and My First In-Person EGU Attendance 
+## UK research visits and my first in-person EGU attendance 
 
 <img src="/images/gallery_imgs/EGU_badge.png" alt="EGU Badge" width="50%" style="float: left; padding-right:30px" />
 
