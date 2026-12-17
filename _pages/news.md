@@ -24,6 +24,9 @@ Just wrapped up an amazing few weeks in Europe! After spending time visiting col
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Attending the climes Interdisciplinary School on Impacts of Climate Extremes​
