@@ -7,6 +7,21 @@ author_profile: true
 
 {% include base_path %}
 
+## UK Research Visits and My First In-Person EGU Attendance 
+
+<img src="/images/gallery_imgs/EGU_badge.png" alt="EGU Badge" width="50%" style="float: left; padding-right:30px" />
+
+**May 8, 2026**
+<br/>
+Just wrapped up an amazing few weeks in Europe! After spending time visiting colleagues and giving seminars on my work at Kings College London, the University of Reading, and the University of Leeds, I gave an invited presentation on my research identifying changes in global extreme heat seasonality at EGU. What an energizing trip filled with sharing science!
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
 ## Attending the climes Interdisciplinary School on Impacts of Climate Extremes​
 
 <img src="/images/gallery_imgs/climes_summer_school.jpg" alt="climes Summer School" width="50%" style="float: left; padding-right:30px" />
